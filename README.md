@@ -2,6 +2,8 @@
 
 **AI-Powered SEC Filing Research & Financial Analysis Terminal**
 
+**Live Application:** [FINSIGHT Research Terminal](https://finsight-terminal.streamlit.app/)
+
 FINSIGHT is a Streamlit research workspace for analysing US-listed operating companies through SEC annual filings and structured SEC Company Facts data. It combines five-year financial analysis, filing exploration, risk screening and filing-grounded question answering.
 
 ## Coverage
